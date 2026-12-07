@@ -1,6 +1,5 @@
 from hang_cho import RideQueue
 
-
 def make(*codes):
     q = RideQueue()
     for c in codes:
